@@ -1,5 +1,7 @@
 # Boxsmarchy
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/boxsmarchy)
+
 A dark [Omarchy](https://omarchy.org/) theme with charcoal panels, silver accents,
 and a [One Dark palette](assets/palette.png) for the terminal and editors.
 
